@@ -313,9 +313,12 @@ html { scroll-padding-top: 5.6rem; }
 }
 .hero__visual::after {
   content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background:
-    linear-gradient(90deg, rgba(22, 8, 36, 0.46) 0%, rgba(22, 8, 36, 0.22) 28%, rgba(22, 8, 36, 0) 54%),
-    linear-gradient(180deg, rgba(22, 8, 36, 0.18), transparent 22%);
+  background: radial-gradient(
+    ellipse 72% 68% at 24% 52%,
+    rgba(72, 32, 110, 0.42) 0%,
+    rgba(48, 20, 78, 0.2) 42%,
+    transparent 70%
+  );
 }
 .hero__slideshow { position: absolute; inset: 0; }
 .hero__slide {
@@ -717,6 +720,7 @@ html { scroll-padding-top: 5.6rem; }
   font-weight: 700;
   letter-spacing: 0.26em; text-transform: uppercase;
   color: #fff; margin-bottom: 2rem; text-align: left;
+  text-shadow: 0 2px 14px rgba(20, 8, 36, 0.4);
   text-shadow: 0 2px 14px rgba(20, 8, 36, 0.55);
 }
 .hero__roles span { color: var(--gold-bright); margin: 0 0.5rem; font-weight: 400; }
@@ -1257,7 +1261,13 @@ html { scroll-padding-top: 5.6rem; }
     padding-bottom: 1.5rem;
   }
   .hero__visual::after {
-    background: linear-gradient(180deg, rgba(22, 8, 36, 0.16) 0%, transparent 24%, transparent 46%, rgba(22, 8, 36, 0.55) 100%);
+    background: linear-gradient(
+      180deg,
+      transparent 0%,
+      transparent 40%,
+      rgba(72, 32, 110, 0.16) 62%,
+      rgba(42, 16, 68, 0.4) 100%
+    );
   }
   .hero__inner { text-align: left; max-width: 36rem; }
   .hero__actions { justify-content: flex-start; }
