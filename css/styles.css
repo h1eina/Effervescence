@@ -367,9 +367,12 @@ html { scroll-padding-top: 5.6rem; }
 @keyframes shimmer { to { background-position: 200% center; } }
 .hero__award {
   font-family: var(--font-award); font-style: normal;
-  font-size: clamp(2.2rem, 4.4vw, 3.4rem); color: #efe4ff;
+  font-size: clamp(2.4rem, 4.8vw, 3.7rem);
   margin-bottom: 0.45rem; text-align: left;
-  text-shadow: 0 2px 16px rgba(20, 8, 36, 0.45);
+  background: linear-gradient(100deg, #f0c2ff, #c43dff 42%, #9a12f0);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 8px rgba(110, 20, 170, 0.55));
 }
 .hero__tagline {
   font-family: var(--font-serif);
@@ -377,14 +380,6 @@ html { scroll-padding-top: 5.6rem; }
   max-width: 28ch; margin: 0 0 2rem; font-style: italic; line-height: 1.35;
 }
 .hero__actions { display: flex; gap: 1.1rem; justify-content: flex-start; align-items: center; flex-wrap: wrap; }
-.hero__baseline {
-  margin: 1.7rem 0 0;
-  font-size: 0.78rem;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: rgba(255, 246, 239, 0.9);
-  text-shadow: 0 2px 14px rgba(20, 8, 36, 0.4);
-}
 .hero__slide--speak { object-position: center 10%; }
 .hero__slide--pink { object-position: 82% center; }
 .about__more-btn {
