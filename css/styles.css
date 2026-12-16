@@ -644,10 +644,9 @@ html { scroll-padding-top: 5.6rem; }
 .nav__links a.is-active::after { width: 100%; }
 
 /* ---------- Connect ---------- */
-.connect__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.connect__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
 .connect__form { grid-column: 2; grid-row: 1; }
-.connect__follow,
-.connect .musings { grid-column: 1 / -1; }
+.connect .musings { grid-column: 1 / -1; margin-top: 0.25rem; }
 .connect__text { color: var(--mist); font-family: var(--font-serif); font-size: 1.2rem; margin: 1.4rem 0 2rem; max-width: 44ch; }
 .connect__channels { list-style: none; display: grid; gap: 0.7rem; }
 .connect__channels a, .ch__static {
@@ -1320,7 +1319,6 @@ html { scroll-padding-top: 5.6rem; }
   .workshops__grid, .shop__grid { grid-template-columns: repeat(2, 1fr); }
   .connect__grid { grid-template-columns: 1fr; }
   .connect__form,
-  .connect__follow,
   .connect .musings { grid-column: auto; grid-row: auto; }
   .reflections__board { grid-template-columns: 1fr; }
   .reflections__feed { padding-left: 0; padding-top: 1rem; border-left: 0; border-top: 1px solid var(--card-line); }
@@ -1591,7 +1589,7 @@ html { scroll-padding-top: 5.6rem; }
   object-position: center 18%;
   display: block;
 }
-.connect__follow { margin-top: 1.8rem; }
+.connect__follow { margin-top: 0; }
 .wcard--note { padding-top: 0; }
 .wcard--note .wcard__band {
   height: 10px;
@@ -1644,11 +1642,11 @@ html { scroll-padding-top: 5.6rem; }
 }
 .connect .section__title { margin-bottom: 0.4rem; }
 .connect__invite {
-  font-family: var(--font-serif); font-size: 1.25rem; color: var(--cream);
-  margin: 0.6rem 0 1.6rem;
+  font-family: var(--font-serif); font-size: 1.2rem; color: var(--cream);
+  margin: 0.85rem 0 0.7rem;
 }
-.connect .follow { margin-top: 0.4rem; margin-bottom: 1.6rem; }
-.connect .musings { margin-top: 0.4rem; }
+.connect .follow { margin-top: 0; margin-bottom: 0; }
+.connect .musings { margin-top: 1.5rem; }
 .field--optional { display: none; }
 .field--optional.is-on { display: block; }
 
