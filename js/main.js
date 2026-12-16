@@ -591,7 +591,7 @@
   /* ---------- Community sign-up (client-side) ---------- */
   const communityForm = $("#communityForm");
   if (communityForm) {
-    communityForm.addEventListener("submit", (e) => {
+    communityForm.addEventListener("submit", async (e) => {
       e.preventDefault();
       const note = $("#communityNote");
       const email = $("#communityEmail").value.trim();
@@ -602,8 +602,20 @@
         return;
       }
       note.classList.remove("is-error");
-      note.textContent = "You’re subscribed to Marie-Paul’s Newsletter ✦";
-      communityForm.reset();
+      try {
+        const res = await fetch("/api/subscribe", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || "Could not save that just now.");
+        note.textContent = data.welcome || "Welcome. You’re on Marie-Paul’s list, and she’ll write to you here.";
+        communityForm.reset();
+      } catch (err) {
+        note.textContent = err.message || "Could not save that just now.";
+        note.classList.add("is-error");
+      }
     });
   }
 })();

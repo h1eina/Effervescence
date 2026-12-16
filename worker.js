@@ -112,6 +112,29 @@ const handleApi = async (request, env, url) => {
     return json(updated);
   }
 
+  if (request.method === "POST" && url.pathname === "/api/subscribe") {
+    const ipHash = await hashIp(request.headers.get("CF-Connecting-IP"));
+    if (await tooMany(env, ipHash, "subscribe", 8, 60 * 60 * 1000)) {
+      return json({ error: "That’s enough sign-ups for now. Please try again later." }, 429);
+    }
+    let payload = {};
+    try { payload = await request.json(); } catch (_) { payload = {}; }
+    const email = cleanText(payload.email, 180).toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return json({ error: "Please enter a valid email address." }, 400);
+    }
+    await env.DB.prepare(
+      "CREATE TABLE IF NOT EXISTS subscribers (id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT NOT NULL UNIQUE, created_at TEXT NOT NULL DEFAULT (datetime('now')))"
+    ).run();
+    await env.DB.prepare(
+      "INSERT INTO subscribers (email) VALUES (?) ON CONFLICT(email) DO NOTHING"
+    ).bind(email).run();
+    return json({
+      ok: true,
+      welcome: "Welcome. You’re on Marie-Paul’s list. New poems and updates will come to this address.",
+    });
+  }
+
   return json({ error: "Not found." }, 404);
 };
 

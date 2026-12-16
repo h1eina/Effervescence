@@ -18,9 +18,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Great+Vibes&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400..600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=20261024v" />
+  <link rel="stylesheet" href="css/styles.css?v=20261216a" />
 </head>
-<body>
+<body class="is-home">
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <div class="aurora" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -71,7 +71,7 @@
           <p class="hero__roles reveal" data-reveal data-delay="220">Poet <span aria-hidden="true">·</span> Performer <span aria-hidden="true">·</span> Artist</p>
           <div class="hero__actions reveal" data-reveal data-delay="320">
             <a href="#about" class="btn btn--gold magnetic">Meet the artist</a>
-            <a href="#experience" class="link-arrow link-arrow--light">Watch the film</a>
+            <a href="#experience" class="btn btn--outline">Watch the film</a>
           </div>
         </div>
       </div>
@@ -102,7 +102,6 @@
             self-expression into unique poetic and artistic experiences that inspire, uplift and
             empower.
           </p>
-          <button type="button" class="about__more-btn" id="aboutMore" aria-expanded="false" aria-controls="aboutMorePanel">Read more</button>
           <div class="about__more" id="aboutMorePanel" hidden>
             <p class="about__lead">
               She is also the founder of <em>House of Effervescence</em>, a creative platform and
@@ -114,13 +113,14 @@
               remains a rising international star whose work invites people to reclaim their
               authenticity – to live their effervescence.
             </p>
-            <ul class="about__facts">
-              <li><strong>Award-winning</strong> Poet &amp; Artist</li>
-              <li><strong>Founder</strong> Entrepreneur</li>
-              <li><strong>Human Rights</strong> Advocate</li>
-              <li><strong>Canada / United Kingdom</strong> Sierra Leonean Heritage</li>
-            </ul>
           </div>
+          <button type="button" class="about__more-btn" id="aboutMore" aria-expanded="false" aria-controls="aboutMorePanel">Read more</button>
+          <ul class="about__facts">
+            <li><strong>Award-winning</strong> Poet &amp; Artist</li>
+            <li><strong>Founder</strong> Entrepreneur</li>
+            <li><strong>Human Rights</strong> Advocate</li>
+            <li><strong>Canada / United Kingdom</strong> Sierra Leonean Heritage</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -166,31 +166,27 @@
       <div class="container">
         <p class="kicker reveal" data-reveal>The movement</p>
         <h2 class="beat__line reveal" data-reveal>A Mindset.<br>A Lifestyle.<br>A Movement.</h2>
-        <p class="beat__text reveal" data-reveal>Grown from the poem into a home for the work, the people, and what comes next.</p>
-        <a href="house.html" class="btn btn--gold magnetic">Enter Effervescence</a>
+        <p class="beat__text reveal" data-reveal>Evolved from a poem into a movement, Effervescence is now a home for projects imagined by Marie-Paul and other artists.</p>
+        <a href="house.html" class="btn btn--gold magnetic">Enter the House of Effervescence</a>
       </div>
     </section>
 
     <section class="section lifestyle" id="shop-teaser" aria-label="Shop">
       <div class="container">
-        <p class="kicker reveal" data-reveal>The shop</p>
-        <h2 class="lifestyle__title reveal" data-reveal>A lifestyle.</h2>
-        <p class="lifestyle__note reveal" data-reveal>A few pieces to live in. Every colorway and every line is in the shop.</p>
+        <h2 class="lifestyle__title reveal" data-reveal>Shop the Movement</h2>
+        <p class="lifestyle__note reveal" data-reveal>Each item is a line you can live in.</p>
         <div class="lifestyle__row reveal" data-reveal>
           <a class="lifestyle__card" href="shop.html">
             <img src="assets/shop/effervescent-white.png" alt="White t-shirt with I am Effervescent design" />
             <strong>I am Effervescent</strong>
-            <span>Worn loud.</span>
           </a>
           <a class="lifestyle__card lifestyle__card--photo" href="shop.html">
             <img src="assets/shop/adventurous-wild-worn.jpg" alt="A young model wearing the Adventurous and Wild tee outdoors" />
             <strong>Adventurous &amp; Wild</strong>
-            <span>Tamed by no wind.</span>
           </a>
           <a class="lifestyle__card" href="shop.html">
             <img src="assets/shop/dance-sky-white.png" alt="White t-shirt with Dance in the Sky design" />
             <strong>Dance in the Sky</strong>
-            <span>For the winged.</span>
           </a>
         </div>
         <a href="shop.html" class="btn btn--gold magnetic">Shop Effervescence</a>
@@ -199,9 +195,8 @@
 
     <section class="section work" id="performances" aria-label="Live Performances">
       <div class="container">
-        <p class="kicker reveal" data-reveal>On stage</p>
         <h2 class="section__title reveal" data-reveal>Live Performances</h2>
-        <p class="section__lede reveal" data-reveal>Readings, talks, and the rooms where the poems are spoken.</p>
+        <p class="section__lede reveal" data-reveal>Readings, talks, and visuals from rooms where the poems have been performed.</p>
         <div class="perf-gallery reveal" data-reveal>
           <figure class="perf-gallery__item">
             <img src="assets/experiences/performance-lohifa.jpg" alt="Marie-Paul performing a poem at the LOHIFA campaign charge" loading="lazy" />
@@ -216,15 +211,23 @@
             <figcaption>Black Health Community</figcaption>
           </figure>
         </div>
-        <div class="work__grid work__grid--pair">
+        <h3 class="videos__title reveal" data-reveal>Video Performances</h3>
+        <div class="work__grid work__grid--pair work__grid--videos">
           <article class="card card--video card--sm card--reading reveal" data-reveal>
+            <span class="card__play" aria-hidden="true"></span>
+            <div class="card__tag">Poem · Film</div>
+            <h3 class="card__title">The Power You Hold</h3>
+            <p class="card__desc">Watch the performance on Marie-Paul’s channel.</p>
+            <a class="card__link" href="https://www.youtube.com/@marie-paulpoet" target="_blank" rel="noopener">Watch on YouTube <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="card card--video card--sm card--reading reveal" data-reveal data-delay="80">
             <span class="card__play" aria-hidden="true"></span>
             <div class="card__tag">First Reading · Film</div>
             <h3 class="card__title">The First Reading for Hamilton Public Library</h3>
             <p class="card__desc">Marie-Paul’s first reading of “Effervescence” for the Hamilton Public Library. Where it all began.</p>
             <a class="card__link" href="https://www.youtube.com/watch?v=Med_pWTau1c" target="_blank" rel="noopener" data-video="Med_pWTau1c" data-video-title="Marie-Paul’s first reading of Effervescence for the Hamilton Public Library">Watch the reading <span aria-hidden="true">→</span></a>
           </article>
-          <article class="card card--video card--sm card--reading reveal" data-reveal data-delay="120">
+          <article class="card card--video card--sm card--reading reveal" data-reveal data-delay="160">
             <span class="card__play" aria-hidden="true"></span>
             <div class="card__tag">Talk · Live</div>
             <h3 class="card__title">Harnessing Your Child’s Special Talent</h3>
@@ -242,12 +245,8 @@
         </figure>
         <div class="feature__copy">
           <h2 class="page-teaser__title reveal" data-reveal>Workshops &amp; Creative Facilitation</h2>
-          <p class="page-teaser__text reveal" data-reveal>
-            Interactive sessions in poetry, performance, and self-expression led by Marie-Paul.
-            Perfect for schools, organizations and community events. Each one is designed to help
-            people find their voice and claim their effervescence.
-          </p>
-          <a href="workshops.html" class="btn btn--gold magnetic">See the workshops</a>
+          <p class="page-teaser__text reveal" data-reveal>Interactive sessions in poetry, performance, and self-expression led by Marie-Paul.</p>
+          <a href="workshops.html" class="btn btn--gold magnetic">Choose a Workshop</a>
         </div>
       </div>
     </section>
@@ -255,7 +254,7 @@
     <section class="closer" aria-label="Connect">
       <div class="container closer__inner">
         <p class="kicker">Say hello</p>
-        <h2 class="closer__title">Let’s<br>live it<br>together.</h2>
+        <h2 class="closer__title">Connect with<br>Marie-Paul</h2>
         <p class="closer__lede">Bookings, workshops, collaborations, or just a hello. She would love to hear from you.</p>
         <a href="connect.html" class="btn btn--gold magnetic">Connect with Marie-Paul</a>
       </div>
@@ -276,13 +275,12 @@
           <div class="footer__social">
             <a href="https://www.instagram.com/liveyoureffervescence/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
             <a href="https://www.youtube.com/@marie-paulpoet" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a>
-            <a href="https://issuu.com/liveyoureffervescence" target="_blank" rel="noopener" aria-label="Issuu">Issuu</a>
             <a href="mailto:connect@mariepaul.ca" aria-label="Email">Email</a>
           </div>
         </div>
         <div class="footer__base container">
           <span>© <span id="year"></span> Marie-Paul Duwai-Sowa · <em>Effervescence</em> · EST. 2024</span>
-          <span class="footer__made">Let it rise. ✦</span>
+          <span class="footer__made">Live Your Effervescence ✦</span>
         </div>
       </footer>
     </section>
