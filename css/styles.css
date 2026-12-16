@@ -560,6 +560,13 @@ html { scroll-padding-top: 5.6rem; }
 }
 
 /* ---------- Work / Productions ---------- */
+.work .section__title,
+.work .section__lede,
+.work .videos__title {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
 .work .section__title { margin-bottom: 1.8rem; }
 .work__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.3rem; }
 .card {
@@ -1696,6 +1703,7 @@ html { scroll-padding-top: 5.6rem; }
 }
 .lifestyle {
   background: #fff;
+  text-align: center;
 }
 .lifestyle__title {
   font-family: var(--font-display);
@@ -1704,15 +1712,15 @@ html { scroll-padding-top: 5.6rem; }
   line-height: 0.92;
   letter-spacing: -0.03em;
   color: var(--ink);
-  margin: 0 0 0.85rem;
-  max-width: 12ch;
+  margin: 0 auto 0.85rem;
+  max-width: 16ch;
 }
 .lifestyle__note {
   font-family: var(--font-serif);
   color: var(--mist);
   font-size: 1.18rem;
   max-width: 34ch;
-  margin: 0;
+  margin: 0 auto;
 }
 .lifestyle__row { gap: 1.1rem; margin: 1.25rem 0 1.15rem; }
 .lifestyle__card {
@@ -1802,8 +1810,13 @@ html { scroll-padding-top: 5.6rem; }
   line-height: 1.12;
   color: var(--ink);
 }
-.closer { padding: clamp(2.4rem, 6vh, 4rem) 0 0; text-align: left; }
-.closer__inner { max-width: 40rem; margin: 0; padding-bottom: clamp(1.8rem, 4vh, 2.6rem); text-align: left; }
+.closer { padding: clamp(2.4rem, 6vh, 4rem) 0 0; text-align: center; }
+.closer__inner {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding-bottom: clamp(1.8rem, 4vh, 2.6rem);
+  text-align: center;
+}
 .closer__title {
   font-family: var(--font-display);
   font-weight: 500;
@@ -1811,14 +1824,14 @@ html { scroll-padding-top: 5.6rem; }
   line-height: 0.9;
   letter-spacing: -0.03em;
   color: var(--ink);
-  margin: 0 0 1rem;
+  margin: 0 auto 1rem;
 }
 .closer__lede {
   font-family: var(--font-serif);
   font-size: 1.2rem;
   color: var(--mist);
   max-width: 34ch;
-  margin: 0 0 1.6rem;
+  margin: 0 auto 1.6rem;
 }
 .closer__mail {
   display: block;
@@ -1837,8 +1850,6 @@ html { scroll-padding-top: 5.6rem; }
 @media (max-width: 960px) {
   .worlds__grid { grid-template-columns: 1fr; }
   .lifestyle__row { grid-template-columns: 1fr 1fr; }
-  .beat { text-align: left; }
-  .beat__line, .beat__text { margin-left: 0; margin-right: 0; }
   .feature__copy .page-teaser__title { white-space: normal; }
   .feature__photo img { max-height: 380px; }
   .feature__grid { gap: 1.2rem; }
