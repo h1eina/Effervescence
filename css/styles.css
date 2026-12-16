@@ -1575,15 +1575,21 @@ html { scroll-padding-top: 5.6rem; }
   margin: 1.6rem 0 0.9rem;
 }
 .work__grid--videos { margin-top: 0; }
-.connect__photo {
-  width: min(240px, 70%);
+.connect__portrait {
+  width: min(280px, 100%);
   aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: center 12%;
-  border-radius: 18px;
+  margin: 0.35rem 0 0;
+  border-radius: 20px;
+  overflow: hidden;
   border: 4px solid var(--gold-bright);
+  background: #f6f1e8;
+}
+.connect__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
   display: block;
-  margin: 0.2rem 0 1rem;
 }
 .connect__follow { margin-top: 1.8rem; }
 .wcard--note { padding-top: 0; }
