@@ -983,7 +983,7 @@ html { scroll-padding-top: 5.6rem; }
 }
 .house__pillars-title {
   font-family: var(--font-display); font-weight: 500; font-size: clamp(1.35rem, 3vw, 1.85rem);
-  color: var(--lilac-deep); margin: clamp(1.2rem, 2.6vh, 1.9rem) 0 1rem;
+  color: var(--gold-deep); margin: clamp(1.2rem, 2.6vh, 1.9rem) 0 1rem;
 }
 .house .pillars { text-align: left; width: 100%; gap: 1.3rem; }
 .house__actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 1.6rem; }
@@ -1568,7 +1568,7 @@ html { scroll-padding-top: 5.6rem; }
   display: block;
   font-family: var(--font-serif); font-style: italic; font-weight: 400;
   font-size: clamp(1.15rem, 2.6vw, 1.75rem); letter-spacing: 0.01em; margin-top: 0.7rem;
-  color: var(--lilac-deep); text-align: center;
+  color: #6e4ea8; text-align: center;
 }
 .house__text--after { margin-top: 1rem; margin-bottom: 0.4rem; }
 .house .pillar {
